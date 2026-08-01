@@ -1,0 +1,48 @@
+.portfolio-return {
+  position: fixed;
+  left: 18px;
+  bottom: 18px;
+  z-index: 9999;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 16px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 999px;
+  color: #fff;
+  background: rgba(16, 16, 16, 0.78);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.24);
+  backdrop-filter: blur(14px);
+  font: 500 12px/1 system-ui, sans-serif;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  transition: transform 180ms ease, background 180ms ease;
+}
+
+.portfolio-return:hover,
+.portfolio-return:focus-visible {
+  color: #fff;
+  background: rgba(16, 16, 16, 0.94);
+  transform: translateY(-2px);
+}
+
+.portfolio-return:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .portfolio-return {
+    left: 12px;
+    bottom: 12px;
+    min-height: 38px;
+    padding: 0 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-return {
+    transition: none;
+  }
+}
