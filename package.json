@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "build": "vite build && node tools/verify-routes.mjs",
+    "preview": "vite preview",
+    "check:routes": "node tools/verify-routes.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",
