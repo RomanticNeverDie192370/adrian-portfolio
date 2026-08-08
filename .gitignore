@@ -1,6 +1,8 @@
 node_modules/
+node_modules.repair-backup/
 dist/
 .pnpm-store/
+.codex-temp/
 tmp/
 output/
 打开网站.bat
